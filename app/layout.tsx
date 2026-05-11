@@ -1,4 +1,4 @@
-import './globals.css';import Link from 'next/link';import {AppProvider} from '@/lib/store';import {routes} from '@/lib/mock';import {Topbar} from '@/lib/topbar';
+import './globals.css';import Link from 'next/link';import {AppProvider} from '@/lib/store';import {routes} from '@/lib/api';import {Topbar} from '@/lib/topbar';
 import { Geist } from "next/font/google";
 import { cn } from "@/lib/utils";
 

@@ -1,2 +1,2 @@
 import { ModulePage } from '@/lib/module-page';
-export default function Page(){return <ModulePage title='dashboard'/>}
+export default function Page(){return <ModulePage title='dashboard' route='/dashboard'/>}
